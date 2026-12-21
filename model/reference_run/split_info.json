@@ -1,0 +1,16 @@
+{
+  "signature": "03561634f4fc163efd39610918e421f6a4d8fea70402a597c08ddac8cf2dd9eb",
+  "seed": 42,
+  "subjects": {
+    "train": 164,
+    "val": 20,
+    "test": 21
+  },
+  "samples": {
+    "train": 921,
+    "val": 112,
+    "test": 119
+  },
+  "data_folder": "data/rf",
+  "manifest_sha256": "839a4b047dbe25f8906eac653820f4771c10dc538e6b60668abd88775c227c52"
+}

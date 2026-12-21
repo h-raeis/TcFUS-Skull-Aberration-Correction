@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv*/
+*.asv
+/data/
+/k-Wave/
+runs/
+evaluation_*/
+/focusing/test_results_attention/
+/focusing/recomputed/
+*.dcm
+*.DCM
+*.dicom
+*.DICOM

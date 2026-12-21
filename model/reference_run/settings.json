@@ -1,0 +1,18 @@
+{
+  "epochs": 100,
+  "batch_size": 1,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 20,
+  "seed": 42,
+  "num_workers": 0,
+  "use_bf16": false,
+  "device": "cuda",
+  "target_center": 2500,
+  "target_scale": 1000,
+  "coordinate_scale_m": 0.11,
+  "model": "AttentionModel",
+  "torch_version": "2.7.1+cu128",
+  "run_label": "training",
+  "code_sha256": "72beff51475f71edabe990549cb4c9f23e5f616850ff553eca8ffc416e14a260"
+}
